@@ -1,0 +1,4 @@
+To help you get started, here are some example grids. You can use developer tools to open the files and set breakpoints. And you can find the source code for these checked in to the github repo [here](https://github.com/jamesrr39/backbone-grid/tree/master/examples/).
+
+* [simple-demo](http://jamesrr39.github.io/backbone-grid/examples/simple-demo/simple-demo.html) - a simple grid, fed some data and displaying it.
+* [deleteable-rows](http://jamesrr39.github.io/backbone-grid/examples/deleteable-rows/deleteable-rows.html) - a grid extended with a custom template and a delete row button, which triggers a remove on the item in the Backbone Collection.
